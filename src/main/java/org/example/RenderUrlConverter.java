@@ -6,7 +6,7 @@ public class RenderUrlConverter {
     public static void main(String[] args) {
         // Usar Url Internal para servicios dentro de Render
         // Usar Url External para cualquier otro host
-        String url = "URL";
+        String url = "Introducir url de Render conector";
 
         // Quitar el `postgresql://`
         url = url.replace("postgresql://", "");
